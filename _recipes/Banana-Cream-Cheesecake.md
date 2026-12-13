@@ -17,18 +17,15 @@ bananas and creamcheese!
 
 # Ingredients
 
-| **Cake**                      |                  |
-|-------------------------------|------------------|
-| Oreos                         | 1 package        |
-| Unsalted butter               | ~2 tbsp          |
-| Low-Fat/Fat-Free Cream Cheese | 3 × 8oz packages |
-| White Sugar                   | 3/4 cups         |
-| Eggs                          | 3                |
-| Bananas                       | 2 - 3            |
-| Vanilla Extract               | 1 tsp            |
-
+| **Cake**                                      |                   |
+| Oreos                                         | 1 package         |
+| Unsalted butter                               | ~2 tbsp           |
+| Low-Fat/Fat-Free Cream Cheese                 | 3 × 8oz packages  |
+| White Sugar                                   | 3/4 cups          |
+| Eggs                                          | 3                 |
+| Bananas                                       | 2 - 3             |
+| Vanilla Extract                               | 1 tsp             |
 | **Topping**                                   |                   |
-|-----------------------------------------------|-------------------|
 | Cold Milk                                     | 1 1/4 cups        |
 | ***Instant*** Pudding Mix (Vanilla or Banana) | 1 × 3.4oz package |
 | Fat-Free Frozen Whipped Topping, Thawed       | ~1/2 cup          |

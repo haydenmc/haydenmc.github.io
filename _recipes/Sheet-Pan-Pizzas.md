@@ -22,31 +22,26 @@ dough and sauce about a day in advance.
 
 # Ingredients
 
-| **Dough**                                             |                          |
-|-------------------------------------------------------|--------------------------|
-| Active Dry Yeast                                      | 2 1/4 tsp, or 1 envelope |
-| Olive Oil or preferred cooking oil                    | 1/2 cup plus a few tbsp  |
-| Kosher Salt                                           | 2 tsp                    |
-| Flour (all-purpose or bread, depending on preference) | 4 cups                   |
-
-| **Sauce**                                                     |            |
-|---------------------------------------------------------------|------------|
-| Whole Peeled Tomatoes (the kind with tomato puree, not water) | 28oz can   |
-| Olive Oil                                                     | 1-2 tbsp   |
-| Minced Garlic                                                 | 1 - 2 tbsp |
-| Red Pepper Flakes                                             | to taste   |
-| Sugar                                                         | to taste   |
-| Salt                                                          | to taste   |
-| Pepper                                                        | to taste   |
-| Basil (dried or fresh)                                        | to taste   |
-| Oregano                                                       | to taste   |
-
-| **Topping**                                      |          |
-|--------------------------------------------------|----------|
-| Whole Fat / Low Moisture Mozzarella              | ~16 oz   |
-| Fresh Grated Parmesan                            | to taste |
-| Hand-Sliced Pepperoni (so it cups up and crisps) | to taste |
-| Whatever else you want                           | to taste |
+| **Dough**                                                     |                          |
+| Active Dry Yeast                                              | 2 1/4 tsp, or 1 envelope |
+| Olive Oil or preferred cooking oil                            | 1/2 cup plus a few tbsp  |
+| Kosher Salt                                                   | 2 tsp                    |
+| Flour (all-purpose or bread, depending on preference)         | 4 cups                   |
+| **Sauce**                                                     |                          |
+| Whole Peeled Tomatoes (the kind with tomato puree, not water) | 28oz can                 |
+| Olive Oil                                                     | 1-2 tbsp                 |
+| Minced Garlic                                                 | 1 - 2 tbsp               |
+| Red Pepper Flakes                                             | to taste                 |
+| Sugar                                                         | to taste                 |
+| Salt                                                          | to taste                 |
+| Pepper                                                        | to taste                 |
+| Basil (dried or fresh)                                        | to taste                 |
+| Oregano                                                       | to taste                 |
+| **Topping**                                                   |                          |
+| Whole Fat / Low Moisture Mozzarella                           | ~16 oz                   |
+| Fresh Grated Parmesan                                         | to taste                 |
+| Hand-Sliced Pepperoni (so it cups up and crisps)              | to taste                 |
+| Whatever else you want                                        | to taste                 |
 
 # Recipe
 
