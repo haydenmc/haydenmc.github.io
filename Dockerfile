@@ -1,4 +1,5 @@
-FROM ruby:3.3-slim
+# Keep in sync with .ruby-version
+FROM ruby:4.0-slim
 
 # Install dependencies
 RUN apt-get update && apt-get install -y \

@@ -10,6 +10,7 @@ gem "jekyll"
 gem "csv"
 gem "base64"
 gem "logger"
+gem "bigdecimal"
 
 # Required for Windows file monitoring
 # REMOVED until https://github.com/Maher4Ever/wdm/issues/27 is resolved.
